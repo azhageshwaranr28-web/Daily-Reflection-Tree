@@ -1,0 +1,20 @@
+START
+
+↓
+Did you have a productive day? (Yes / No)
+
+IF YES:
+    ↓
+    What made it productive?
+        → Work → Maintain discipline
+        → Learning → Continue learning
+        → Health → Maintain routine
+
+IF NO:
+    ↓
+    Why not productive?
+        → Distraction → Reduce phone usage
+        → Low Energy → Improve sleep
+        → No Plan → Plan next day
+
+END
